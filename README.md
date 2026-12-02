@@ -5,7 +5,7 @@
 Interactive ER diagrams and visual git diffs for Postgres `structure.sql`, MySQL dumps, SQLite schemas and Rails `schema.rb` files.
 It's written in Rust and compiled to WebAssembly: one engine runs in the CLI, the browser viewer and embeddable HTML diagrams.
 
-**[Try it in your browser](https://dobrinov.github.io/schema/app/)**, no install needed. It opens on a sample migration's diff · [Website](https://dobrinov.github.io/schema/) · [Examples](https://dobrinov.github.io/schema/examples/)
+**[Try it in your browser](https://dobrinov.github.io/schema/app/)**, no install needed. It opens on a sample migration's diff · [Website](https://dobrinov.github.io/tools/schema/) · [Examples](https://dobrinov.github.io/schema/examples/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dark.png">
