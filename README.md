@@ -246,7 +246,7 @@ No. The CLI's server listens on `127.0.0.1` only, and everything is parsed and l
 
 `make site` builds `docs/`, which contains:
 
-- a landing page, with a changelog section rendered from `CHANGELOG.md`
+- a redirect from the old landing page to https://dobrinov.github.io/tools/schema/
 - a gallery of embedded examples
 - the full app as a serverless **playground** (drop in any `.sql` or `schema.rb` file; nothing leaves the browser)
 - standalone HTML exports
