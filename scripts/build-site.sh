@@ -20,7 +20,7 @@ subst() { sed -e "s#{{REPO_URL}}#$REPO_URL#g" -e "s#{{SITE_URL}}#$SITE_URL#g" "$
 
 # the landing page moved to https://dobrinov.github.io/tools/schema/: site/index.html redirects there
 subst "$ROOT/site/index.html" "$OUT/index.html"
-cp "$ROOT/site/site.css" "$ROOT/site/og.png" "$ROOT/site/apple-touch-icon.png" "$ROOT/web/favicon.svg" "$OUT/"
+cp "$ROOT/site/site.css" "$ROOT/site/apple-touch-icon.png" "$ROOT/web/favicon.svg" "$OUT/"
 subst "$ROOT/site/examples/index.html" "$OUT/examples/index.html"
 cp "$ROOT/examples/structure.sql" "$ROOT/examples/structure.next.sql" "$OUT/data/"
 
